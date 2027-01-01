@@ -6,7 +6,7 @@ Audit only the source snapshot imported into this repository from:
 - Source branch: `nexus-dn-sg-first-loop`
 - Exact commit: `8cdd002ba9aa4a796093a7a1f0d544b302a7c2e3`
 
-Read `SOURCE_MANIFEST.md` and all three `SOURCE_BUNDLE_PART_*.md` files. They contain 34 source, test, and status/design files. The bundles preserve file paths and original Git blob SHA-1 identifiers.
+Read `SOURCE_MANIFEST.md` and all three `SOURCE_BUNDLE_PART_*.md` files. Together, the five bundles contain 42 unique source, test, status/design, and execution-path files. Part 4 supplies World/perception dependencies; part 5 supplies the actual simulation and experiment-controller path. The bundles preserve file paths and original Git blob SHA-1 identifiers.
 
 ## Rules
 - This is a read-only audit. Do not edit or commit code in either repository.
