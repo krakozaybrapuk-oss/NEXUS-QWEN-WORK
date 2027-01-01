@@ -6,10 +6,18 @@
 - Audit workspace branch: `audit/ea3a-current`
 - Source files are preserved verbatim in `SOURCE_BUNDLE_PART_1.md`, `SOURCE_BUNDLE_PART_2.md`, and `SOURCE_BUNDLE_PART_3.md`.
 - Integrity identifiers are GitHub Git blob SHA-1 values, not SHA-256 file hashes.
-- 34 source/test/document files imported. All were fetched from the same exact source commit.
+- 42 unique source/test/document files imported across five source bundles (one supporting bundle repeats WorldObservation.kt as context). All were fetched from the same exact source commit.
 
 | Source file | Git blob SHA-1 |
 |---|---|
+| app/src/main/java/org/nexus/developmental/world/WorldInteractionPhysics.kt | 3621aee2341b6f04fa6e166dbfa628e40d44f2eb |
+| app/src/main/java/org/nexus/developmental/world/WorldMapConfiguration.kt | 1550652acdceabf6c9868e3b0bf81429821de23b |
+| app/src/main/java/org/nexus/developmental/world/WorldObjectPresetCatalog.kt | a5005de8c1c2406dc274b8da43469bf7944cd1e1 |
+| app/src/main/java/org/nexus/developmental/world/WorldObjectProperties.kt | a02f66f8ab79cede495632292f62a7ac3b08e4d9 |
+| app/src/main/java/org/nexus/developmental/agent/ContactTemperatureSensor.kt | 8a8f0f7082484d1f8b2b0b077dae99e947a4194b |
+| app/src/main/java/org/nexus/developmental/simulation/DevelopmentalSimulation.kt | 6364c7f66a2e2077c92ed5802ec70323be3a250a |
+| app/src/test/java/org/nexus/developmental/simulation/DevelopmentalSimulationTest.kt | 48ff46c42671de5fc376e32062a89f89c741f818 |
+| app/src/main/java/org/nexus/cognitive/DevelopmentalExperimentController.kt | 0719c325ac7d97fb2d9edeb7bc3b3ad72ed88ef3 |
 | app/src/main/java/org/nexus/developmental/agent/DevelopmentalAgent.kt | 16913a52af5f1f4eda401327d98deec1c2c4d4dd |
 | app/src/main/java/org/nexus/developmental/agent/AgentMemory.kt | 038aba06bc5609ac59c51fc66b100e7320030700 |
 | app/src/main/java/org/nexus/developmental/agent/AdaptiveActionPlanner.kt | 1705ffdd3d4e538eaee338323afa31869af82ff6 |
